@@ -5,6 +5,7 @@ import { Store } from '@ngrx/store';
 import { AppState } from 'src/app/store/app.reducer';
 
 @Component({
+  standalone: false,
   selector: 'app-league',
   templateUrl: './league.component.html',
   styleUrls: ['./league.component.scss'],

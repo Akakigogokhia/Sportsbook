@@ -6,6 +6,7 @@ import { Subscription } from 'rxjs';
 import { User } from '../auth/auth.models';
 
 @Component({
+  standalone: false,
   selector: 'app-home',
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.scss'],

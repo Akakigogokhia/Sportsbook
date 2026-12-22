@@ -8,6 +8,7 @@ import { Ticket } from 'src/app/shared/models/betting.models';
 import { User } from '../../auth/auth.models';
 
 @Component({
+  standalone: false,
   selector: 'app-ticket',
   templateUrl: './ticket.component.html',
   styleUrls: ['./ticket.component.scss'],

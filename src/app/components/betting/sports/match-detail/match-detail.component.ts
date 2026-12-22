@@ -10,6 +10,7 @@ import { FilterService } from '../../services/filter.service';
 import { Router } from '@angular/router';
 
 @Component({
+  standalone: false,
   selector: 'app-match-detail',
   templateUrl: './match-detail.component.html',
   styleUrls: ['./match-detail.component.scss'],

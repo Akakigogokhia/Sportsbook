@@ -4,6 +4,7 @@ import { AppState } from './store/app.reducer';
 import * as AuthActions from './components/auth/store/auth.actions';
 
 @Component({
+  standalone: false,
   selector: 'app-root',
   templateUrl: './app.component.html',
   styleUrls: ['./app.component.scss'],

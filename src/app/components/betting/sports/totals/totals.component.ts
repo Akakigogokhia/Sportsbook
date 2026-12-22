@@ -3,6 +3,7 @@ import { BetsliptService } from 'src/app/components/betslip/services/betslip.ser
 import { Event, Totals } from 'src/app/shared/models/market.model';
 
 @Component({
+  standalone: false,
   selector: 'app-totals',
   templateUrl: './totals.component.html',
   styleUrls: ['./totals.component.scss'],

@@ -7,6 +7,7 @@ import { Store } from '@ngrx/store';
 import { BetsliptService } from 'src/app/components/betslip/services/betslip.service';
 
 @Component({
+  standalone: false,
   selector: 'app-match-preview',
   templateUrl: './match-preview.component.html',
   styleUrls: ['./match-preview.component.scss'],

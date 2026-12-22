@@ -1,4 +1,4 @@
-import { NgModule } from '@angular/core';
+import { NgModule, provideZoneChangeDetection } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { HTTP_INTERCEPTORS, HttpClientModule } from '@angular/common/http';
 
@@ -29,6 +29,7 @@ import { AuthInterceptorService } from './core/interceptors/auth-interceptor.ser
     SharedModule,
   ],
   providers: [
+    provideZoneChangeDetection(),
     {
       provide: HTTP_INTERCEPTORS,
       useClass: AuthInterceptorService,

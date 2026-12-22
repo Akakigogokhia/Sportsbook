@@ -3,6 +3,7 @@ import { Pipe, PipeTransform } from '@angular/core';
 import { DateService } from 'src/app/components/betting/services/date.service';
 
 @Pipe({
+  standalone: false,
   name: 'formatDate',
 })
 export class FormatDatePipe implements PipeTransform {

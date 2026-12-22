@@ -1,6 +1,8 @@
 # Sportsbook
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.0.5.
+Use Node.js 22.12+ (22.x) or 24.x and run `npm ci`. Copy `src/environments/environment.example.ts` to `src/environments/environment.ts` before building. Empty values allow a local build without access to Firebase or RapidAPI. Browser bundles are public. Keep private API keys on a backend.
+
+The Angular 21 build uses temporary dependency overrides for security fixes. Recheck them when updating the CLI.
 
 ## Development server
 

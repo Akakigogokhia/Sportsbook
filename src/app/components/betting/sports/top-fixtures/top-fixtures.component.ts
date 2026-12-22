@@ -9,6 +9,7 @@ import { FilterService } from '../../services/filter.service';
 import * as BettingActions from '../../store/betting.actions';
 
 @Component({
+  standalone: false,
   selector: 'app-top-fixtures',
   templateUrl: './top-fixtures.component.html',
   styleUrls: ['./top-fixtures.component.scss'],

@@ -7,6 +7,7 @@ import { OddsService } from '../../../services/odds.service';
 import { BetsliptService } from 'src/app/components/betslip/services/betslip.service';
 
 @Component({
+  standalone: false,
   selector: 'app-period',
   templateUrl: './period.component.html',
   styleUrls: ['./period.component.scss'],

@@ -7,6 +7,7 @@ import { AppState } from 'src/app/store/app.reducer';
 import * as BettingSelectors from '../../../store/betting.selectors';
 
 @Component({
+  standalone: false,
   selector: 'app-special-markets',
   templateUrl: './special-markets.component.html',
   styleUrls: ['./special-markets.component.scss'],

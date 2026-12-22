@@ -5,6 +5,7 @@ import { AppState } from 'src/app/store/app.reducer';
 import { Bet } from 'src/app/shared/models/betting.models';
 
 @Component({
+  standalone: false,
   selector: 'app-bet',
   templateUrl: './bet.component.html',
   styleUrls: ['./bet.component.scss'],

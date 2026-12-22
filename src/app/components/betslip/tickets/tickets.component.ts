@@ -7,6 +7,7 @@ import * as BetsliptSelectors from '../store/betslip.selectors';
 import * as BetslipActions from '../store/betslip.actions';
 import { User } from '../../auth/auth.models';
 @Component({
+  standalone: false,
   selector: 'app-tickets',
   templateUrl: './tickets.component.html',
   styleUrls: ['./tickets.component.scss'],
